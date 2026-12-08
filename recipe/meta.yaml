@@ -1,4 +1,4 @@
-{% set version = "13.5.0" %}
+{% set version = "13.5.1" %}
 
 package:
   name: cuda
